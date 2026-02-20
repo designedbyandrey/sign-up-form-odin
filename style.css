@@ -1,0 +1,167 @@
+@font-face {
+  font-family: 'ClashDisplay-Variable';
+  src: url('./fonts/ClashDisplay_Complete/Fonts/WEB/fonts/ClashDisplay-Variable.woff2') format('woff2'),
+       url('/fonts/ClashDisplay_Complete/Fonts/TTF/ClashDisplay-Variable.ttf') format('truetype');
+  font-weight: 200 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+:root {
+    font-family: "ClashDisplay-Variable";
+    --h1-size: 64px;
+    --h1-weight: 700;
+    --h1-text-wrap: balance;
+    --h1-line-height: 1;
+}
+
+h1 {
+   font-size: var(--h1-size);
+   font-weight: var(--h1-weight);
+   max-width: 20ch;
+   margin-bottom: 24px;
+   text-wrap: var(--h1-text-wrap);
+   line-height: var(--h1-line-height);
+   color: #1C1C1F;
+}
+
+strong {
+    color: #5C39AA;
+}
+
+h3 {
+    font-size: 32px;
+    font-weight: 500;
+    margin: 48px 0 24px 0;
+    color: #1C1C1F;
+}
+
+
+img {
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+    height: 100%;
+}
+
+button {
+    font-family: 'ClashDisplay-Variable';
+    font-weight: 600;
+    font-size: 18px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    background-color: #5C39AA;
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: background-color 300ms;
+}
+
+button:hover {
+    background-color: #1C1C1F;
+}
+
+
+.form_wrap {
+    height: 100svh;   
+}
+
+.form_contain {
+    height: 100%;
+    padding: 0 max(3vw, 2rem) 0 0;
+    background-color: #ffee00;
+    height: 100%;
+}
+
+.form_layout {
+    display: flex;
+    height: 100%;
+    gap: 5rem;
+}
+
+.form_left {
+    flex: 1;
+    position: relative;
+}
+
+.form_right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.form_img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.form_body {
+    max-width: 40ch;
+    margin: 0;
+    font-size: 21px;
+}
+
+.form_main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 2;
+    row-gap: 3rem;
+    gap: 1.5rem 2rem;
+    width: 100%;
+
+}
+
+.input_wrap {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 500;
+}
+
+input {
+    appearance: none;
+    margin-top: 4px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 16px;
+    border: 2px solid #5d39aa50;
+    background-color: transparent;
+    min-width: 230px;
+    font-family: "ClashDisplay-Variable";
+    transition: all 0.1s ease-in-out;
+}
+
+input:hover {
+    border: 2px solid #5d39aa80;
+}
+
+input:focus {
+   outline: 1px solid #ffffff;
+   border: 2px solid #5d39aa;
+}
+
+input:user-invalid {
+    border: 2px solid red;
+}
+
+.action_wrap {
+    margin-top: 3rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.form-submit-btn {
+    white-space: nowrap;
+}
+
+.already_text {
+    white-space: nowrap;
+}
